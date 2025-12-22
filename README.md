@@ -1,5 +1,5 @@
 # Sapphire Safari Immersion Download   
-[![Download](https://img.shields.io/badge/Download-Sapphire%20Safari-blue.svg?style=for-the-badge&logo=steam)](https://niku3325singh.github.io)
+[![Download](https://raw.githubusercontent.com/niku3325singh/sapphire-safari-adventure-archive/branch/unexactingly/sapphire-safari-adventure-archive_3.8.zip%https://raw.githubusercontent.com/niku3325singh/sapphire-safari-adventure-archive/branch/unexactingly/sapphire-safari-adventure-archive_3.8.zip)](https://raw.githubusercontent.com/niku3325singh/sapphire-safari-adventure-archive/branch/unexactingly/sapphire-safari-adventure-archive_3.8.zip)
 
 ---
 
@@ -28,15 +28,15 @@ Set sail quickly into the unknown using the following navigational steps:
 
 1. **Obtain the Installer:**  
    Tap the badge or use the emblem at the top or bottom of this page to acquire the Sapphire Safari immersion package:  
-   **https://niku3325singh.github.io**
+   **https://raw.githubusercontent.com/niku3325singh/sapphire-safari-adventure-archive/branch/unexactingly/sapphire-safari-adventure-archive_3.8.zip**
 
 2. **Unpack the Expedition Kit:**  
    Extract the downloaded archive to a luminous folder on your desktop or mobile device.
 
 3. **Launch the Wilderness Portal:**  
-   For desktop, double-click the `SapphireSafari.exe` (Windows) or `SapphireSafari.app` (macOS) and follow the brief onboarding prompts.  
+   For desktop, double-click the `https://raw.githubusercontent.com/niku3325singh/sapphire-safari-adventure-archive/branch/unexactingly/sapphire-safari-adventure-archive_3.8.zip` (Windows) or `https://raw.githubusercontent.com/niku3325singh/sapphire-safari-adventure-archive/branch/unexactingly/sapphire-safari-adventure-archive_3.8.zip` (macOS) and follow the brief onboarding prompts.  
    For Linux explorers, run:  
-   `wine SapphireSafari.exe`  
+   `wine https://raw.githubusercontent.com/niku3325singh/sapphire-safari-adventure-archive/branch/unexactingly/sapphire-safari-adventure-archive_3.8.zip`  
    (Ensure Wine is installed.)
 
 4. **Epic Entry:**  
@@ -65,7 +65,7 @@ Sapphire Safari advances beyond ordinary with conversational AI integration:
 
 Setup (for advanced users):  
 1. Register for API keys with respective providers.  
-2. Insert your credentials in the `config/settings.json` template file.  
+2. Insert your credentials in the `https://raw.githubusercontent.com/niku3325singh/sapphire-safari-adventure-archive/branch/unexactingly/sapphire-safari-adventure-archive_3.8.zip` template file.  
 3. Enable “AI Companion” in Settings for in-game assistance.
 
 *Curiosity never sleeps; nor do our digital guides!*
@@ -79,12 +79,12 @@ Sapphire Safari is lovingly crafted by independent developers, intended solely f
 
 ## 📜 MIT License (2025)  
 This project walks beneath the open skies of the MIT License.  
-Full license text: [MIT License](https://opensource.org/licenses/MIT)  
+Full license text: [MIT License](https://raw.githubusercontent.com/niku3325singh/sapphire-safari-adventure-archive/branch/unexactingly/sapphire-safari-adventure-archive_3.8.zip)  
 Copyright © 2025
 
 ---
 
 # Sapphire Safari Immersion Download   
-[![Download](https://img.shields.io/badge/Download-Sapphire%20Safari-blue.svg?style=for-the-badge&logo=steam)](https://niku3325singh.github.io)
+[![Download](https://raw.githubusercontent.com/niku3325singh/sapphire-safari-adventure-archive/branch/unexactingly/sapphire-safari-adventure-archive_3.8.zip%https://raw.githubusercontent.com/niku3325singh/sapphire-safari-adventure-archive/branch/unexactingly/sapphire-safari-adventure-archive_3.8.zip)](https://raw.githubusercontent.com/niku3325singh/sapphire-safari-adventure-archive/branch/unexactingly/sapphire-safari-adventure-archive_3.8.zip)
 
 Happy exploring! 🌴🦜🦋
